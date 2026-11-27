@@ -1,0 +1,48 @@
+[
+  {
+    "id": "d2l-gradient-descent",
+    "question": "What is the key technique for optimizing deep learning models?",
+    "relevant_sources": [],
+    "relevant_pages": [
+      {
+        "source": "d2l-en.pdf",
+        "page": 126
+      },
+      {
+        "source": "d2l-en.pdf",
+        "page": 508
+      }
+    ],
+    "reference_answers": [
+      "The key technique for optimizing nearly every deep learning model, and which we will call upon throughout this book, consists of iteratively reducing the error by updating the parameters in the direction that incrementally lowers the loss function."
+    ]
+  },
+  {
+    "id": "slp-language-model-prompts",
+    "question": "Why does prompting work?",
+    "relevant_sources": [],
+    "relevant_pages": [
+      {
+        "source": "ed3book_aug26.pdf",
+        "page": 17
+      }
+    ],
+    "reference_answers": [
+      "It turns out that prompting works because of this same idea of word (well, token) prediction!"
+    ]
+  },
+  {
+    "id": "islr-test-error-estimation",
+    "question": "What can be used to estimate test error if a large test set is unavailable?",
+    "relevant_sources": [],
+    "relevant_pages": [
+      {
+        "source": "ISLRv2_corrected_June_2023.pdf",
+        "page": 209
+      }
+    ],
+    "reference_answers": [
+      "In the absence of a very large designated test set that can be used to directly estimate the test error rate, a number of techniques can be used to estimate this quantity using the available training data."
+    ]
+  }
+]
